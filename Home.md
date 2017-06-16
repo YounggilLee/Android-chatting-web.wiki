@@ -5,6 +5,6 @@ The project is to develop an app that allow users communicate each other. The ch
 
 The user data will stored in Firebase.
 
-Implement recyclerView to display chatting context.
+Implement recyclerView to display user profile.
 
 Implement Fragment to organize navigation var. 
